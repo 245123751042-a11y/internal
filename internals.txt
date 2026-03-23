@@ -1,0 +1,40 @@
+1. git init
+syntax:git init
+usage:Initializes a new Git repository in your project folder.
+
+2.git clone
+syntax:git clone <repository_url>
+usage:Copies an existing remote repository to your local machine.
+
+3.git status
+syntax:git status
+usage:Shows the current state of the working directory.
+
+4.git add
+syntax:git add <file_name>
+usage:Adds changes to the staging area.
+
+5.git commit
+syntax:git commit -m "commit message"
+usage:Saves staged changes to the repository.
+
+6.git push
+syntax:git push origin <branch_name>
+usage:Uploads local commits to a remote repository.
+
+7.git pull
+syntax:git pull origin <branch_name>
+usage:Fetches and merges changes from a remote repository.
+
+8.git branch
+syntax:git branch
+       git branch <branch_name>
+usage:Lists, creates, or deletes branches
+
+9.git checkout
+syntax:git checkout <branch_name>
+usage:Switches branches or restores files.
+
+10.git merge
+Usage: Combines changes from one branch into another
+Syntax: git merge <branch_name>
